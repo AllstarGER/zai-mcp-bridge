@@ -1,0 +1,3 @@
+[mcp_servers.zai]
+command = "python3"
+args = ["/absolute/path/to/zai-mcp-bridge/bin/zai_mcp_server.py"]
